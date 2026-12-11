@@ -337,7 +337,7 @@ a {
 .portrait-img {
   position: relative;
   z-index: 2;
-  margin-top: -28%;
+  margin-top: -45%;
   width: 100%;
   filter: grayscale(100%) contrast(1.08);
 }
